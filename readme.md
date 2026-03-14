@@ -1,4 +1,3 @@
-```markdown
 # Automatic Email Generator API
 
 A simple REST API that automatically generates email addresses.  
